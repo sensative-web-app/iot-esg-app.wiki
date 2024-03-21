@@ -12,3 +12,5 @@ New variables should be added to this page, but in case we forget, this command 
 ```
 $ git grep -hEio 'process.env.\w+'|sort|uniq|sed -r 's/^process\.env\.//'
 ```
+
+In Vercel, the variables are configured here: https://vercel.com/sensative-projekts-projects/iot-esg-app/settings/environment-variables
