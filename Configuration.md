@@ -6,3 +6,9 @@ Some environment variables that need to be configured:
 * NEXT_PUBLIC_YGGIO_REDIRECT_URI
 * SECRET_COOKIE_PASSWORD
 * YGGIO_CLIENT_SECRET
+
+New variables should be added to this page, but in case we forget, this command can usually find them:
+
+```
+$ git grep -hEio 'process.env.\w+'|sort|uniq|sed -r 's/^process\.env\.//'
+```
