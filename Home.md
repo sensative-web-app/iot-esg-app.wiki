@@ -7,7 +7,10 @@ For the app to function correctly, each user must have an Yggio account and belo
 It is important to note that the app is dependent on the correct configuration and settings within the Yggio platform to function as intended. This includes ensuring that the organizational structure is properly set up with properties and apartments/offices as Subunits and that users are correctly assigned to the corresponding user groups.
 
 Yggio Docs: https://staging.yggio.net/docs/ 
+
 Yggio Swagger: https://staging.yggio.net/swagger/ 
 
+
 Production: https://iot-esg-app.vercel.app
+
 Staging: https://iot-esg-app-staging.vercel.app
