@@ -1,5 +1,3 @@
-## Building
-
 The application is written in TypeScript with Next.js and runs on Node.js version 20.x. It can be built with Docker or Podman (the CI uses Podman) using the Dockerfile:
 
 ```bash
