@@ -5,7 +5,7 @@ $ podman build -t app .
 $ podman run -it --rm --publish=3000:3000 --env-file=env.txt app
 ```
 
-In the above example, env.txt defines various environment variables as described in Configuration.
+In the above example, `env.txt` defines various environment variables as described in [Configuration](Configuration).
 
 A pre-built image (built by the CI pipeline) can be downloaded from the GitHub container repository:
 
