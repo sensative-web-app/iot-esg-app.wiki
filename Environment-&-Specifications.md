@@ -1,0 +1,13 @@
+## **Development Environment**
+- **Programming languages, frameworks, and libraries**: TypeScript, Next.js, iron-session, mqtt
+- **Development tools**: VSCode, Zed, Postman
+- **Coding standards**:
+  - `camelCase` for variables and functions
+  - `PascalCase` for components
+  - `kebab-case` for files
+  - 2 spaces indentation
+- **APIs**: Sensatives API Yggio
+- **Databases**: None
+- **Servers**: Next.js
+- **Services**:
+  - Vercel for cloud hosting
