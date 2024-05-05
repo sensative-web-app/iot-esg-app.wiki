@@ -19,3 +19,10 @@ Or use the the `-via` option to set up the SSH tunnel automatically:
 ```
 $ vncviewer localhost::5901 -via sensative@cscloud7-14.lnu.se
 ```
+
+SSH host key fingerprints:
+```
+ED25519: SHA256:I0LSATwF9JrWZVEi0PSWydfl9lSDSgC42jroR7Ae7tY
+RSA:     SHA256:QMhgPQsacatqwVUr1wlaYyk+ApTM3zCHFPCRbaqY63Y
+ECDSA:   SHA256:O4DU2BskhNzGN6Ozi7BMj5qZZQLP9Co4EjzUI/6JAHw
+```
